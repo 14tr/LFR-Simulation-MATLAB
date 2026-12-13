@@ -1,5 +1,6 @@
 # LFR-Simulation-MATLAB
 Repo for scripts of simulation in MATLAB
+Each script has the instruction of variables used in a function at the beginning
 
 Motor Simulation Scripts:
 motor_continuous_response: Motor simulation in continuous domain
